@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">右クリックメニューの例</title>
+  <desc id="desc">コマを右クリックしたときに表示される操作メニューの例。</desc>
+  <rect width="960" height="540" fill="#eef2f6"/>
+  <rect x="64" y="56" width="832" height="428" rx="8" fill="#ffffff" stroke="#cfd8e3"/>
+  <rect x="92" y="92" width="776" height="344" rx="5" fill="#e7eef5" stroke="#cbd5e1"/>
+  <g stroke="#c2cfdd" stroke-width="1">
+    <path d="M140 92v344M188 92v344M236 92v344M284 92v344M332 92v344M380 92v344M428 92v344M476 92v344M524 92v344M572 92v344M620 92v344M668 92v344M716 92v344M764 92v344M812 92v344"/>
+    <path d="M92 140h776M92 188h776M92 236h776M92 284h776M92 332h776M92 380h776M92 428h776"/>
+  </g>
+  <circle cx="312" cy="236" r="42" fill="#cf3f5d" stroke="#ffffff" stroke-width="5"/>
+  <text x="293" y="245" font-family="sans-serif" font-size="18" font-weight="700" fill="#ffffff">PC</text>
+  <rect x="386" y="164" width="256" height="276" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="410" y="196" font-family="sans-serif" font-size="16" font-weight="700" fill="#1f2937">探偵 アオイ</text>
+  <text x="410" y="218" font-family="sans-serif" font-size="12" fill="#64748b">コマの操作</text>
+  <g font-family="sans-serif" font-size="14">
+    <rect x="410" y="236" width="208" height="30" rx="5" fill="#e8f1ff"/><text x="424" y="256" fill="#1f6feb" font-weight="700">編集</text><text x="584" y="256" fill="#64748b">E</text>
+    <rect x="410" y="272" width="208" height="30" rx="5" fill="#ffffff"/><text x="424" y="292" fill="#1f2937">右に45度回転</text><text x="584" y="292" fill="#64748b">R</text>
+    <rect x="410" y="308" width="208" height="30" rx="5" fill="#ffffff"/><text x="424" y="328" fill="#1f2937">複製</text><text x="584" y="328" fill="#64748b">D</text>
+    <rect x="410" y="344" width="208" height="30" rx="5" fill="#ffffff"/><text x="424" y="364" fill="#1f2937">固定 / 固定解除</text><text x="584" y="364" fill="#64748b">L</text>
+    <rect x="410" y="380" width="208" height="30" rx="5" fill="#fff1f2"/><text x="424" y="400" fill="#be123c" font-weight="700">削除</text><text x="562" y="400" fill="#64748b">Delete</text>
+  </g>
+  <path d="M352 246 C374 248 378 250 386 250" stroke="#1f2937" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#1f2937"/>
+    </marker>
+  </defs>
+  <text x="96" y="468" font-family="sans-serif" font-size="15" fill="#475569">対象を右クリックすると、その場で使える操作だけが表示されます。</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">画像ピッカーの例</title>
+  <desc id="desc">画像を検索して選択する画像ピッカーの例。</desc>
+  <rect width="960" height="540" fill="#eef2f6"/>
+  <rect x="112" y="54" width="736" height="432" rx="10" fill="#ffffff" stroke="#cfd8e3"/>
+  <text x="148" y="96" font-family="sans-serif" font-size="22" font-weight="700" fill="#1f2937">画像を選択</text>
+  <rect x="148" y="120" width="436" height="38" rx="6" fill="#ffffff" stroke="#cfd8e3"/>
+  <text x="166" y="144" font-family="sans-serif" font-size="14" fill="#94a3b8">画像名で検索</text>
+  <rect x="600" y="120" width="94" height="38" rx="6" fill="#f8fafc" stroke="#cfd8e3"/>
+  <text x="622" y="144" font-family="sans-serif" font-size="14" font-weight="700" fill="#475569">画像なし</text>
+  <rect x="704" y="120" width="108" height="38" rx="6" fill="#1f6feb"/>
+  <text x="728" y="144" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff">アップロード</text>
+  <rect x="148" y="178" width="664" height="44" rx="6" fill="#f8fafc" stroke="#cfd8e3" stroke-dasharray="5 5"/>
+  <text x="350" y="205" font-family="sans-serif" font-size="14" fill="#64748b">画像ファイルをここにドロップして追加できます</text>
+  <g font-family="sans-serif">
+    <rect x="148" y="246" width="126" height="126" rx="8" fill="#e8f1ff" stroke="#9ec5fe"/>
+    <circle cx="211" cy="302" r="30" fill="#cf3f5d"/><text x="198" y="310" font-size="16" font-weight="700" fill="#ffffff">PC</text>
+    <text x="156" y="398" font-size="13" fill="#1f2937">aoi_icon.png</text>
+    <rect x="296" y="246" width="126" height="126" rx="8" fill="#f1f5f9" stroke="#cfd8e3"/>
+    <rect x="326" y="284" width="66" height="50" rx="5" fill="#24384f"/><text x="338" y="314" font-size="14" font-weight="700" fill="#ffffff">MAP</text>
+    <text x="304" y="398" font-size="13" fill="#1f2937">map_hall.jpg</text>
+    <rect x="444" y="246" width="126" height="126" rx="8" fill="#fff7ed" stroke="#fed7aa"/>
+    <rect x="474" y="282" width="66" height="56" rx="6" fill="#f0b84d"/><text x="489" y="315" font-size="14" font-weight="700" fill="#3b2b09">NOTE</text>
+    <text x="452" y="398" font-size="13" fill="#1f2937">marker.png</text>
+    <rect x="592" y="246" width="126" height="126" rx="8" fill="#f8fafc" stroke="#cfd8e3"/>
+    <circle cx="655" cy="308" r="32" fill="#24384f"/><text x="636" y="316" font-size="16" font-weight="700" fill="#ffffff">NPC</text>
+    <text x="600" y="398" font-size="13" fill="#1f2937">npc_face.webp</text>
+  </g>
+</svg>

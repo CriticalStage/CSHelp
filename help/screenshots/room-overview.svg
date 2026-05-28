@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">ルーム画面の例</title>
+  <desc id="desc">盤面、上部ツール、チャット欄があるCriticalStageのルーム画面例。</desc>
+  <rect width="960" height="540" fill="#eef2f6"/>
+  <rect x="24" y="20" width="912" height="44" rx="8" fill="#ffffff" stroke="#cfd8e3"/>
+  <text x="44" y="48" font-family="sans-serif" font-size="18" font-weight="700" fill="#1f2937">クリステ卓</text>
+  <g font-family="sans-serif" font-size="13" font-weight="700">
+    <rect x="204" y="30" width="52" height="24" rx="5" fill="#e8f1ff"/><text x="218" y="47" fill="#1f6feb">シーン</text>
+    <rect x="264" y="30" width="42" height="24" rx="5" fill="#f5f7fa"/><text x="275" y="47" fill="#475569">駒</text>
+    <rect x="314" y="30" width="42" height="24" rx="5" fill="#f5f7fa"/><text x="325" y="47" fill="#475569">場</text>
+    <rect x="364" y="30" width="42" height="24" rx="5" fill="#f5f7fa"/><text x="375" y="47" fill="#475569">画</text>
+    <rect x="414" y="30" width="42" height="24" rx="5" fill="#f5f7fa"/><text x="425" y="47" fill="#475569">音</text>
+    <rect x="464" y="30" width="42" height="24" rx="5" fill="#f5f7fa"/><text x="475" y="47" fill="#475569">記</text>
+  </g>
+  <rect x="24" y="84" width="612" height="432" rx="8" fill="#ffffff" stroke="#cfd8e3"/>
+  <rect x="44" y="106" width="572" height="302" rx="5" fill="#e7eef5" stroke="#cbd5e1"/>
+  <g stroke="#c2cfdd" stroke-width="1">
+    <path d="M92 106v302M140 106v302M188 106v302M236 106v302M284 106v302M332 106v302M380 106v302M428 106v302M476 106v302M524 106v302M572 106v302"/>
+    <path d="M44 154h572M44 202h572M44 250h572M44 298h572M44 346h572M44 394h572"/>
+  </g>
+  <circle cx="164" cy="206" r="34" fill="#cf3f5d" stroke="#ffffff" stroke-width="4"/>
+  <text x="149" y="213" font-family="sans-serif" font-size="16" font-weight="700" fill="#ffffff">PC</text>
+  <circle cx="440" cy="258" r="34" fill="#24384f" stroke="#ffffff" stroke-width="4"/>
+  <text x="421" y="265" font-family="sans-serif" font-size="16" font-weight="700" fill="#ffffff">NPC</text>
+  <rect x="262" y="166" width="112" height="34" rx="17" fill="#f0b84d" stroke="#ffffff" stroke-width="3"/>
+  <text x="285" y="188" font-family="sans-serif" font-size="14" font-weight="700" fill="#3b2b09">調査地点</text>
+  <rect x="96" y="430" width="172" height="54" rx="6" fill="#f8fafc" stroke="#cfd8e3"/>
+  <text x="112" y="454" font-family="sans-serif" font-size="14" font-weight="700" fill="#1f2937">盤面</text>
+  <text x="112" y="474" font-family="sans-serif" font-size="13" fill="#64748b">コマ・パネル・マーカーを操作</text>
+  <rect x="660" y="84" width="276" height="432" rx="8" fill="#ffffff" stroke="#cfd8e3"/>
+  <text x="684" y="118" font-family="sans-serif" font-size="17" font-weight="700" fill="#1f2937">チャット</text>
+  <rect x="684" y="140" width="228" height="46" rx="6" fill="#f8fafc" stroke="#d7dee8"/>
+  <text x="700" y="162" font-family="sans-serif" font-size="13" font-weight="700" fill="#1f2937">メイン / 探偵</text>
+  <text x="700" y="178" font-family="sans-serif" font-size="12" fill="#64748b">扉の向こうを調べます。</text>
+  <rect x="684" y="198" width="228" height="58" rx="6" fill="#f8fafc" stroke="#d7dee8"/>
+  <text x="700" y="220" font-family="sans-serif" font-size="13" font-weight="700" fill="#1f2937">1d100&lt;=55</text>
+  <text x="700" y="238" font-family="sans-serif" font-size="12" fill="#64748b">成功値 55 / 出目 28 / 成功</text>
+  <rect x="684" y="436" width="170" height="42" rx="6" fill="#ffffff" stroke="#cfd8e3"/>
+  <text x="700" y="462" font-family="sans-serif" font-size="13" fill="#94a3b8">メッセージを入力...</text>
+  <rect x="864" y="436" width="48" height="42" rx="6" fill="#1f6feb"/>
+  <text x="876" y="462" font-family="sans-serif" font-size="13" font-weight="700" fill="#ffffff">送信</text>
+</svg>
